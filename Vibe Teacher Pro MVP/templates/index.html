@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Teacher Pro | Cognitive Architect</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="dark-theme">
+    <div class="dashboard-container">
+        <!-- Sidebar: System Telemetry -->
+        <aside class="sidebar">
+            <div class="logo">VIBE TEACHER PRO</div>
+            <div class="telemetry-widget">
+                <h3>SYSTEM TELEMETRY</h3>
+                <p>Status: <span class="neon-green">ONLINE</span></p>
+                <p>Memory: <span class="neon-cyan">SYNCED (ChromaDB)</span></p>
+                <p>State: <span class="neon-cyan">ACTIVE (Supabase)</span></p>
+            </div>
+            <div class="user-tier">
+                <h3>ACCOUNT</h3>
+                <p>Role: <span class="neon-gold">SENIOR ARCHITECT</span></p>
+            </div>
+        </aside>
+
+        <!-- Main Panel: The Reasoning Engine -->
+        <main class="chat-engine">
+            <div id="chat-history" class="terminal-view">
+                <p class="system-msg">>>> SYSTEM INITIALIZED. AWAITING INPUT...</p>
+            </div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Enter architectural query...">
+                <button onclick="sendQuery()">EXECUTE</button>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        async function sendQuery() {
+            const input = document.getElementById('user-input');
+            const history = document.getElementById('chat-history');
+            const message = input.value;
+            if(!message) return;
+
+            // Immediate UI feedback
+            history.innerHTML += `<p class="user-msg">USER: ${message}</p>`;
+            input.value = '';
+
+            try {
+                const response = await fetch('/v1/tutor/chat', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({message: message, user_id: 'dev_test_01'})
+                });
+
+                const data = await response.json();
+
+                // PHASE 5: Stripe Paywall Trigger
+                if (response.status === 402) {
+                    history.innerHTML += `<p class="system-msg">>>> TOLLBOOTH TRIGGERED. REDIRECTING...</p>`;
+                    window.location.href = data.checkout_url;
+                    return;
+                }
+
+                // THE CONTRACT: Explicitly check for data.response to avoid 'undefined'
+                if (data.response) {
+                    history.innerHTML += `<p class="ai-msg">ARCHITECT: ${data.response}</p>`;
+                } else {
+                    history.innerHTML += `<p class="system-msg">>>> ERROR: Handshake Violation. Check Backend Keys.</p>`;
+                }
+
+            } catch (error) {
+                console.error("Connection Failure:", error);
+                history.innerHTML += `<p class="system-msg">>>> CRITICAL: Connection to Brain Lost.</p>`;
+            }
+
+            // Auto-scroll to bottom
+            history.scrollTop = history.scrollHeight;
+        }
+    </script>
+</body>
+</html>

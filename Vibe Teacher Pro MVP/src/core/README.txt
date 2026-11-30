@@ -1,0 +1,2 @@
+Core logic, Vector memory management, and Sandbox execution.
+"Memory Module: Uses ChromaDB and SentenceTransformers to index project files into vector space. Allows the AI to perform semantic retrieval of codebase context."

@@ -1,0 +1,5 @@
+"Sandbox Module: Provides a secure environment for testing AI-generated code. Executes code in a subprocess to catch errors before they reach the user interface."
+Why this is a 10/10 step:
+The "Zero-Fail" Guarantee: By testing code before you see it, you remove the frustration of "it didn't work." If the sandbox reports an error, the AI can "see" that error and fix it before you even know it existed.
+
+Security: While a production-grade sandbox requires Docker, this subprocess approach gives you a lightweight, local "safety net" that is perfect for your development speed.

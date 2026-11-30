@@ -1,0 +1,142 @@
+2026-06-17 03:40:09,504 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Logger Online.
+2026-06-17 03:40:09,644 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Logger Online.
+2026-06-17 03:40:09,646 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Logger Online.
+2026-06-17 03:40:13,325 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:40:13,401 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:40:13,442 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:40:23,928 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:40:23,929 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:40:23,929 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:40:23,930 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:40:23,976 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:40:23,977 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:42:38,020 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Logger Online.
+2026-06-17 03:42:38,073 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Logger Online.
+2026-06-17 03:42:38,330 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Logger Online.
+2026-06-17 03:42:41,915 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:42:41,923 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:42:42,161 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:42:51,877 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:42:51,880 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:42:51,893 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:42:51,894 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:42:52,046 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:42:52,048 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:43:14,073 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:43:14,237 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:43:14,322 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:43:23,890 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:43:23,891 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:43:23,900 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:43:23,900 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:43:23,927 - vibe_teacher_pro - INFO - [main.py:25] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:43:23,928 - vibe_teacher_pro - INFO - [main.py:29] - SYSTEM READY: Cognitive Architect is Online.
+2026-06-17 03:44:35,130 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:44:35,293 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:44:35,420 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:44:45,745 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:44:45,745 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 03:44:45,746 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:44:45,746 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 03:44:45,750 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:44:45,750 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 03:48:11,034 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:48:18,004 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:48:21,250 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:48:21,251 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 03:51:10,039 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:51:16,236 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 03:51:19,286 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 03:51:19,286 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 04:03:06,443 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 04:03:11,225 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 04:03:11,225 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 04:03:37,248 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 04:03:39,732 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 04:03:39,732 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 04:04:16,808 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 04:04:20,366 - vibe_teacher_pro - INFO - [main.py:21] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 04:04:20,366 - vibe_teacher_pro - INFO - [main.py:22] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 04:04:51,303 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 04:04:54,042 - vibe_teacher_pro - INFO - [main.py:17] - SYSTEM READY: Infrastructure Hardened.
+2026-06-17 04:05:05,679 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 04:05:10,211 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 04:05:12,362 - vibe_teacher_pro - INFO - [main.py:17] - SYSTEM READY: Infrastructure Hardened.
+2026-06-17 04:05:16,923 - vibe_teacher_pro - ERROR - [main.py:38] - UI RENDER FAILURE: cannot use 'tuple' as a dict key (unhashable type: 'dict')
+2026-06-17 06:27:13,691 - vibe_teacher_pro - ERROR - [main.py:38] - UI RENDER FAILURE: cannot use 'tuple' as a dict key (unhashable type: 'dict')
+2026-06-17 06:32:05,507 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 06:32:05,510 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 06:32:10,012 - vibe_teacher_pro - INFO - [main.py:34] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 06:32:10,012 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM READY: Cognitive Architect is Online and Synced.
+2026-06-17 06:32:35,171 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 06:32:44,644 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 06:32:50,803 - vibe_teacher_pro - INFO - [main.py:34] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 06:32:50,804 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM READY: Cognitive Architect is Online and Synced.
+2026-06-17 06:34:04,398 - vibe_teacher_pro - INFO - [memory_vault.py:21] - MEMORY STORED: Data archived for User dev_test_01
+2026-06-17 06:34:05,144 - vibe_teacher_pro - ERROR - [main.py:111] - SYSTEM ARCHITECTURE FAILURE: {'message': "Could not find the 'is_paid' column of 'user_progress' in the schema cache", 'code': 'PGRST204', 'hint': None, 'details': None}
+2026-06-17 06:34:29,028 - vibe_teacher_pro - ERROR - [main.py:111] - SYSTEM ARCHITECTURE FAILURE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-06-17 07:21:28,514 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 07:21:28,524 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 07:21:35,910 - vibe_teacher_pro - INFO - [main.py:34] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 07:21:35,910 - vibe_teacher_pro - INFO - [main.py:34] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 07:21:35,911 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM READY: Cognitive Architect is Online and Synced.
+2026-06-17 07:21:35,911 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM READY: Cognitive Architect is Online and Synced.
+2026-06-17 07:21:45,446 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 07:21:45,550 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 07:21:48,402 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 07:21:48,486 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 07:21:56,130 - vibe_teacher_pro - INFO - [main.py:34] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 07:21:56,131 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM READY: Cognitive Architect is Online and Synced.
+2026-06-17 07:21:56,254 - vibe_teacher_pro - INFO - [main.py:34] - CLOUD AUDIT SUCCESSFUL: Supabase Instance Verified.
+2026-06-17 07:21:56,255 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM READY: Cognitive Architect is Online and Synced.
+2026-06-17 08:46:52,665 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 08:46:55,491 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 08:46:55,499 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 08:47:01,399 - vibe_teacher_pro - INFO - [main.py:34] - SYSTEM TELEMETRY: Supabase Instance Verified.
+2026-06-17 08:47:01,399 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM TELEMETRY: Cognitive Memory (ChromaDB) Synced.
+2026-06-17 08:47:01,399 - vibe_teacher_pro - INFO - [main.py:37] - SYSTEM TELEMETRY: Cognitive Memory (ChromaDB) Synced.
+2026-06-17 08:47:01,400 - vibe_teacher_pro - INFO - [main.py:38] - STATUS: 10/10 Industrial Architecture Online.
+2026-06-17 08:47:01,400 - vibe_teacher_pro - INFO - [main.py:38] - STATUS: 10/10 Industrial Architecture Online.
+2026-06-17 08:47:53,715 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 08:47:54,679 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 08:48:33,146 - vibe_teacher_pro - ERROR - [main.py:114] - SYSTEM ARCHITECTURE FAILURE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-06-17 09:28:54,243 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:28:54,244 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:28:56,829 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 09:28:56,836 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 09:29:03,451 - vibe_teacher_pro - INFO - [main.py:30] - SYSTEM TELEMETRY: Supabase Verified.
+2026-06-17 09:29:03,451 - vibe_teacher_pro - INFO - [main.py:30] - SYSTEM TELEMETRY: Supabase Verified.
+2026-06-17 09:29:03,451 - vibe_teacher_pro - INFO - [main.py:31] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 09:29:03,451 - vibe_teacher_pro - INFO - [main.py:31] - SYSTEM READY: 10/10 Architecture Online.
+2026-06-17 09:30:04,593 - vibe_teacher_pro - ERROR - [main.py:103] - SYSTEM ARCHITECTURE FAILURE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-06-17 09:30:19,230 - vibe_teacher_pro - ERROR - [main.py:103] - SYSTEM ARCHITECTURE FAILURE: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-06-17 09:40:20,648 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:40:20,648 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:40:45,423 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:42:51,613 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:42:51,641 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:45:35,605 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:45:35,630 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 09:45:57,395 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 16:36:37,385 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 16:36:39,986 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 16:36:39,989 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 16:36:45,348 - vibe_teacher_pro - INFO - [main.py:35] - SYSTEM TELEMETRY: Supabase Instance Verified.
+2026-06-17 16:36:45,348 - vibe_teacher_pro - INFO - [main.py:35] - SYSTEM TELEMETRY: Supabase Instance Verified.
+ynced.
+2026-06-17 16:36:45,348 - vibe_teacher_pro - INFO - [main.py:39] - STATUS: 10/10 Industrial Architecture Online.
+2026-06-17 16:36:45,349 - vibe_teacher_pro - INFO - [main.py:38] - SYSTEM TELEMETRY: Cognitive Memory (ChromaDB) Synced.
+2026-06-17 16:36:45,349 - vibe_teacher_pro - INFO - [main.py:39] - STATUS: 10/10 Industrial Architecture Online.
+2026-06-17 16:36:56,087 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 16:36:56,139 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 16:36:59,549 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 16:36:59,625 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 16:37:05,342 - vibe_teacher_pro - INFO - [main.py:35] - SYSTEM TELEMETRY: Supabase Instance Verified.
+2026-06-17 16:37:05,342 - vibe_teacher_pro - INFO - [main.py:38] - SYSTEM TELEMETRY: Cognitive Memory (ChromaDB) Synced.
+2026-06-17 16:37:05,342 - vibe_teacher_pro - INFO - [main.py:39] - STATUS: 10/10 Industrial Architecture Online.
+2026-06-17 16:37:05,618 - vibe_teacher_pro - INFO - [main.py:35] - SYSTEM TELEMETRY: Supabase Instance Verified.
+2026-06-17 16:37:05,619 - vibe_teacher_pro - INFO - [main.py:38] - SYSTEM TELEMETRY: Cognitive Memory (ChromaDB) Synced.
+2026-06-17 16:37:05,620 - vibe_teacher_pro - INFO - [main.py:39] - STATUS: 10/10 Industrial Architecture Online.
+2026-06-17 16:37:25,201 - vibe_teacher_pro - INFO - [logger.py:27] - DIAGNOSTIC HEARTBEAT: Industrial Architecture Online.
+2026-06-17 16:37:26,877 - vibe_teacher_pro - INFO - [memory_vault.py:10] - MEMORY VAULT: Vector Database Initialized.
+2026-06-17 16:40:24,987 - vibe_teacher_pro - ERROR - [main.py:122] - SYSTEM ARCHITECTURE FAILURE: resilient_generate_content() got an unexpected keyword argument 'model_name'

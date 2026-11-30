@@ -1,0 +1,13 @@
+{
+  "title": "Python Developer Path",
+  "modules": [
+    {
+      "name": "Basics",
+      "lessons": ["variables.md", "data_types.md", "loops.md"]
+    },
+    {
+      "name": "Advanced",
+      "lessons": ["functions.md", "classes.md"]
+    }
+  ]
+}

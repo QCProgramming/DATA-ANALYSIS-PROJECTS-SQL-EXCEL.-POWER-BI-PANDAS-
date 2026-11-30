@@ -1,0 +1,5 @@
+Decoupled Logic: The Supervisor doesn't do the work; it routes the work. This allows us to scale by adding more agents (Debugger, Planner, etc.) later without breaking the existing code.
+
+Scalability: When you want to add a "Security Agent," you just add one elif statement here.
+
+Governance: It starts by loading your RULES.md immediately, ensuring the AI never forgets your project constraints.

@@ -1,0 +1,17 @@
+In professional engineering, you never just "save text." You define a strict schema so your system can query, filter, and analyze data reliably
+. This demonstrates "Systems Thinking"—the ability to build for scalability
+
+
+Contextual Sovereignty: By using this schema, the AI can search for lessons not just by keywords, but by difficulty level or completion status, ensuring it doesn't repeat lessons you've already mastered
+.
+Semantic Search: When you ask a question, the Vector Database will compare your query against these Lesson objects to find the most relevant information, even if you don't use the exact terminology
+.
+B2B Scalability: This structure allows you to eventually package the engine for companies to turn their internal PDFs into conversational tutors, as you can easily map their documents to this schema
+.
+
+Choose Pinecone if you want the fastest possible path to a public URL and a Stripe paywall. It handles the "heavy lifting" of the cloud so you can focus on the business layer
+.
+Choose ChromaDB if you want to prove you are a Lead Architect who can build self-contained, resilient systems. It shows you know how to handle data persistence and indexing from the ground up
+.
+We are now jumping into the most critical intelligence layer of your application: Retrieval-Augmented Generation (RAG)
+. This allows your AI to "read" your lessons and recall past user struggles across sessions

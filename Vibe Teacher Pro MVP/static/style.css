@@ -1,0 +1,55 @@
+:root {
+    --bg-deep: #0d1117;
+    --bg-panel: #161b22;
+    --neon-cyan: #58a6ff;
+    --neon-green: #3fb950;
+    --text-gray: #8b949e;
+}
+
+body {
+    background-color: var(--bg-deep);
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+}
+
+.dashboard-container { display: flex; height: 100vh; }
+
+.sidebar {
+    width: 250px;
+    background-color: var(--bg-panel);
+    border-right: 1px solid #30363d;
+    padding: 20px;
+}
+
+.chat-engine { flex-grow: 1; display: flex; flex-direction: column; padding: 20px; }
+
+.terminal-view {
+    flex-grow: 1;
+    background-color: black;
+    border: 1px solid #30363d;
+    padding: 20px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.neon-green { color: var(--neon-green); }
+.neon-cyan { color: var(--neon-cyan); }
+.user-msg { color: #f0f6fc; }
+.ai-msg { color: var(--neon-cyan); margin-bottom: 15px; }
+
+input {
+    width: 80%;
+    background: transparent;
+    border: 1px solid #30363d;
+    color: white;
+    padding: 10px;
+}
+
+button {
+    background-color: var(--neon-green);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}

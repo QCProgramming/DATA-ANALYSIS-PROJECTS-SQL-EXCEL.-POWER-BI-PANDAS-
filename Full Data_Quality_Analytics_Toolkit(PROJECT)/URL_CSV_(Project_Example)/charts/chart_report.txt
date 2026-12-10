@@ -1,0 +1,18 @@
+AUTOMATIC CHART REPORT
+==================================================
+total_bill: Identifier
+tip: Numeric Measure
+sex: Category
+smoker: Category
+day: Category
+time: Date Column
+size: Numeric Measure
+tip: Histogram Created
+tip: Boxplot Created
+size: Histogram Created
+size: Boxplot Created
+sex: Bar Chart Created
+smoker: Bar Chart Created
+day: Bar Chart Created
+time: Date Field Detected
+Correlation Heatmap Created

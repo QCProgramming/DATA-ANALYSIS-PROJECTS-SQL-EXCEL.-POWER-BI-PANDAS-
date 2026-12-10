@@ -1,0 +1,7 @@
+Pandas → data manipulation
+NumPy → numerical calculations
+Matplotlib → charts
+Seaborn → advanced visualizations
+OpenPyXL → Excel support
+ReportLab → PDF generation
+lxml → website table scraping

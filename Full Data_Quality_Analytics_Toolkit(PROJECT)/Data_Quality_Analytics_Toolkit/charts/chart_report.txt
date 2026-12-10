@@ -1,0 +1,19 @@
+AUTOMATIC CHART REPORT
+==================================================
+company: Category
+location: Category
+industry: Category
+total_laid_off: Identifier
+percentage_laid_off: Identifier
+date: Date Column
+stage: Category
+country: Category
+funds_raised_millions: Numeric Measure
+funds_raised_millions: Histogram Created
+funds_raised_millions: Boxplot Created
+company: Bar Chart Created
+location: Bar Chart Created
+industry: Bar Chart Created
+stage: Bar Chart Created
+country: Bar Chart Created
+date: Date Field Detected

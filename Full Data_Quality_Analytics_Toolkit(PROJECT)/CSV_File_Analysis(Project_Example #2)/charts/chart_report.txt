@@ -1,0 +1,21 @@
+AUTOMATIC CHART REPORT
+==================================================
+Transaction ID: Identifier
+Item: Category
+Quantity: Numeric Measure
+Price Per Unit: Numeric Measure
+Total Spent: Numeric Measure
+Payment Method: Category
+Location: Category
+Transaction Date: Date Column
+Quantity: Histogram Created
+Quantity: Boxplot Created
+Price Per Unit: Histogram Created
+Price Per Unit: Boxplot Created
+Total Spent: Histogram Created
+Total Spent: Boxplot Created
+Item: Bar Chart Created
+Payment Method: Bar Chart Created
+Location: Bar Chart Created
+Transaction Date: Date Field Detected
+Correlation Heatmap Created

@@ -1,0 +1,1 @@
+GUI ↓ Data Import ↓ Data Profiling ↓ Data Validation ↓ Data Cleaning ↓ Analysis Engine ↓ Visualization Engine ↓ Report Engine ↓ Export Engine ↓ Project Workspace
